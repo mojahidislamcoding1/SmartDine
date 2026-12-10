@@ -1,0 +1,33 @@
+{
+  "name": "smartdine-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "SmartDine modular monolith backend (Express, Mongoose, Socket.IO)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.12.1",
+    "morgan": "^1.10.0",
+    "socket.io": "^4.8.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^12.0.0"
+  },
+  "config": {
+    "mongodbMemoryServer": {
+      "version": "6.0.15"
+    }
+  }
+}
